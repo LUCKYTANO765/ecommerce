@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"c:/Users/joaquin/Desktop/proyectos informatica/ecommerce/backend/.env\"*)",
+      "Bash(ls \"c:/Users/joaquin/Desktop/proyectos informatica/ecommerce/frontend/.env\"*)",
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "Bash(npm --version)",
+      "Bash(where docker *)",
+      "Bash(\"/c/Program Files/Docker/Docker/resources/bin/docker.exe\" --version)",
+      "Bash(where psql *)",
+      "Bash(pg_isready -h localhost -p 5432)",
+      "Bash(\"/c/Program Files/PostgreSQL/16/bin/psql.exe\" --version)",
+      "Bash(\"/c/Program Files/PostgreSQL/17/bin/psql.exe\" --version)",
+      "Bash(\"/c/Program Files/PostgreSQL/15/bin/psql.exe\" --version)",
+      "Read(//c/Program Files/PostgreSQL//**)",
+      "Bash(\"/c/Program Files/PostgreSQL/18/bin/psql.exe\" --version)",
+      "Bash(\"/c/Program Files/PostgreSQL/18/bin/pg_isready.exe\" -h localhost -p 5432)",
+      "Bash(PGPASSWORD='Joaquin5566@' \"/c/Program Files/PostgreSQL/18/bin/psql.exe\" -h localhost -U postgres -c \"CREATE DATABASE ecommerce;\")",
+      "Bash(npm install *)",
+      "Bash(npx prisma *)",
+      "Bash(npm run *)",
+      "Bash(powershell.exe -Command 'Get-NetTCPConnection -LocalPort 4000 -ErrorAction SilentlyContinue | Select-Object -ExpandProperty OwningProcess | ForEach-Object { Stop-Process -Id $_ -Force -ErrorAction SilentlyContinue }; Write-Host '\\\\''killed'\\\\''')"
+    ]
+  }
+}
